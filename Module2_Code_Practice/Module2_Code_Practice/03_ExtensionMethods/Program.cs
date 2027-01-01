@@ -19,10 +19,10 @@ class Program
     {
         string name = "Priya";
 
-        // Extension methods can be called like instance methods.
+        
         string result = name.AddWelcome().AddMessage();
 
-        // Normal method chaining example.
+      
         string cleaned = "  hello  ".Trim().ToUpper();
 
         Console.WriteLine(result);
